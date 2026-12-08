@@ -1,4 +1,4 @@
-<img width="1220" height="2268" alt="image" src="https://github.com/user-attachments/assets/9f8fd81b-819f-4b4c-a74b-ddc9c232d778" /># Example Voting App
+<img width="4032" height="509" alt="image" src="https://github.com/user-attachments/assets/6c6f40b3-27ee-42bb-b20a-938ac198ed41" /><img width="1220" height="2268" alt="image" src="https://github.com/user-attachments/assets/9f8fd81b-819f-4b4c-a74b-ddc9c232d778" /># Example Voting App
 
 A simple distributed application running across multiple Docker containers.
 
@@ -65,7 +65,7 @@ example of the various types of pieces and languages you might see (queues, pers
 deal with them in Docker at a basic level.
 
 
-#DevOps Assessment: Vote Docker Image Smoke Test
+DevOps Assessment: Vote Docker Image Smoke Test
 ### Objective
 
 The objective of this assessment is to implement a reliable GitHub Actions pull-request check for the Vote application.
