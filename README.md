@@ -64,6 +64,7 @@ This isn't an example of a properly architected perfectly designed distributed a
 example of the various types of pieces and languages you might see (queues, persistent data, etc), and how to
 deal with them in Docker at a basic level.
 
+===============================================
 
 #DevOps Assessment: Vote Docker Image Smoke Test
 ### Objective
@@ -200,7 +201,5 @@ The initial pull-request smoke test completed successfully.
 
 The Docker image built, the container started, and the application returned HTTP 200.
 The test container was removed after execution.
-
-
 
 
